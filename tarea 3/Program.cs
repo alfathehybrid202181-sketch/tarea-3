@@ -1,0 +1,1 @@
+﻿//pense que debia junta ambas consultas en 1, digamos contactesclassv1 como una clase
